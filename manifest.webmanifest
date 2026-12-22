@@ -8,8 +8,8 @@
   "scope": "/english-trainer-pwa/",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#ffffff",
-  "theme_color": "#52d400",
+  "background_color": "#edf3ea",
+  "theme_color": "#edf3ea",
   "icons": [
     {
       "src": "/english-trainer-pwa/icon-192.png",
