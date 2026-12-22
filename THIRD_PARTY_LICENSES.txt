@@ -10477,7 +10477,7 @@ This Source Code Form is "Incompatible With Secondary Licenses", as
 defined by the Mozilla Public License, v. 2.0.
 
 
-===== lightningcss-win32-x64-msvc@1.33.0 — MPL-2.0 =====
+===== lightningcss-linux-x64-gnu@1.33.0 — MPL-2.0 =====
 
  Mozilla Public License Version 2.0
 ==================================
